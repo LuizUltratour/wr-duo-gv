@@ -1,7 +1,7 @@
 (function (w, d) {
   'use strict';
 
-  var GALLERY_URL = 'https://skylineip.s3.amazonaws.com/Tour%20Virtual/sas-calper/ferramentas/modern-galery-feel/index.html';
+  var GALLERY_URL = 'https://skylineip.s3.amazonaws.com/Tour%20Virtual/wr-construtora/ferramentas/galeria-wr-duo/index.html';
 
   var overlay    = null;
   var msgHandler = null;
@@ -28,7 +28,7 @@
 
     var iframe = d.createElement('iframe');
     iframe.src  = GALLERY_URL + '?mode=' + encodeURIComponent(mode || 'imagens');
-    iframe.style.cssText = 'width:100%;height:100%;border:none;display:block;background:#F1EBE4;';
+    iframe.style.cssText = 'width:100%;height:100%;border:none;display:block;background:#E4E4E4;';
     iframe.setAttribute('allow', 'fullscreen');
 
     overlay.appendChild(iframe);
